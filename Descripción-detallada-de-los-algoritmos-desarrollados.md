@@ -1,1 +1,3 @@
 # Descripción detallada de los algoritmos desarrollados
+
+Para determinar la posicion grafica que van a ocupar los dragones de la oleada, si tiene forma de lista ordenada, se determina su posicion en la lista y se ordenan en columnas al estilo space invaders. En caso de ser una alineacion con forma de arbol se estima cuantos niveles tiene el arbol para saber cuantos dragones hay en el aproximadamente en el ultimo nivel, cada nivel representando una columna hasta llegar al root. Para dibujar y actualizar la posicion de las entidades se ultiliza el patron Observer que informa a las classes Drawer, Collisions y GameController. Ademas asi se determina la muerte de los dragones para actualizar la formacion a la recibida por el servidor.
