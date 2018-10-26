@@ -1,1 +1,4 @@
 # Descripción de las estructuras de datos desarrolladas.
+Para el proyecto se utilizaron dos tipos distintos de estructuras de datos: "Listas simplemente enlazadas", las cuales consisten en la emulacion manual de los objetos "Lista" existentes en varios lenguajes, y  "Árboles B, AVL y Biarios", que son estructuras no lineales en las que cada nodo puede apuntar a uno o varios nodos, pero solo tienen un padre, es decir, solo es apuntado por otro nodo.
+
+La emulacion de las listas consiste en crear manualmente los metodos necesarios para que la lista pueda agregar, eliminar y buscar elementos segun se necesite, ademas de esto se busca que la lista pueda almacenar la informacion en sus nodos los cuales se deben conectar de forma manual por medio de clases y metodos. Asimismo, los árboles tienen métodos de ordenamiento, así como de agregar, eliminar y buscar elementos.
