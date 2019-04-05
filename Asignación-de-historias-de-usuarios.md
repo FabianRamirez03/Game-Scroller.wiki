@@ -1,2 +1,2 @@
 # Asignación de historias de usuarios   
-![divisiondetares](https://user-images.githubusercontent.com/38987714/47597292-b870af00-d94a-11e8-8808-dd68208f1525.PNG)
+![image](https://user-images.githubusercontent.com/38987714/55604835-0e822380-572f-11e9-8f63-cc12b44e22f1.png)
